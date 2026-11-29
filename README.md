@@ -1,4 +1,7 @@
 # Baskt
+
+![CI](https://github.com/amandeepnitj/Baskt/actions/workflows/ci.yml/badge.svg)
+
 Platform to connect customers with local grocery vendors
 
 ### Problem: 
