@@ -35,4 +35,6 @@ Phase 1 delivers a deployed, tested, discovery-only platform. Local grocery stor
 Java 21, Spring Boot, Spring Security (JWT), Spring Data JPA, PostgreSQL with PostGIS, Flyway, Redis, RabbitMQ, Docker, GitHub Actions, JUnit 5, Mockito, Testcontainers, Swagger (OpenAPI)
 
 ### How to Run :
-             Coming Soon
+
+### Run everything with Docker
+docker compose up --build
