@@ -19,3 +19,6 @@ app:
   jwt:
     secret: ${JWT_SECRET:dev-only-secret-change-me-at-least-32-chars}
     expiry-minutes: 60
+  admin:
+    email: ${ADMIN_EMAIL:}
+    password: ${ADMIN_PASSWORD:}
