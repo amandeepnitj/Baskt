@@ -1,20 +1,24 @@
 package com.avee.baskt.inventory;
 
+import com.avee.baskt.inventory.upload.CsvRow;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.jdbc.core.RowMapper;
+import org.springframework.jdbc.core.namedparam.NamedParameterJdbcTemplate;
 import org.springframework.stereotype.Repository;
 
 import java.math.BigDecimal;
-import java.util.List;
-import java.util.Optional;
+import java.util.*;
 
 @Repository
 public class InventoryRepository {
 
     private final JdbcTemplate jdbc;
+    // field
+    private final NamedParameterJdbcTemplate namedJdbc;
 
     public InventoryRepository(JdbcTemplate jdbc) {
         this.jdbc = jdbc;
+        this.namedJdbc = new NamedParameterJdbcTemplate(jdbc);
     }
 
     private static final RowMapper<InventoryResponse> MAPPER = (rs, n) -> new InventoryResponse(
@@ -80,4 +84,29 @@ public class InventoryRepository {
                 Integer.class, storeId, productId);
         return n != null && n > 0;
     }
+    // add to InventoryRepository
+    public void upsertBulk(Long storeId, List<CsvRow> rows) {
+        jdbc.batchUpdate("""
+        INSERT INTO store_products (store_id, product_id, price, in_stock)
+        VALUES (?, ?, ?, ?)
+        ON CONFLICT (store_id, product_id)
+        DO UPDATE SET price = EXCLUDED.price,
+                      in_stock = EXCLUDED.in_stock,
+                      updated_at = now(),
+                      version = store_products.version + 1
+        """,
+                rows.stream().map(r -> new Object[]{storeId, r.productId(), r.price(), r.inStock()}).toList());
+    }
+
+
+// constructor add: this.namedJdbc = new NamedParameterJdbcTemplate(jdbc);
+
+    public Set<Long> findExistingProductIds(Set<Long> ids) {
+        if (ids.isEmpty()) return Set.of();
+        List<Long> found = namedJdbc.queryForList(
+                "SELECT id FROM products WHERE id IN (:ids)",
+                Map.of("ids", ids), Long.class);
+        return new HashSet<>(found);
+    }
+
 }
