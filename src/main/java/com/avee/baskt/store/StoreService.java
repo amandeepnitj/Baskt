@@ -21,12 +21,20 @@ public class StoreService {
     }
 
     public StoreResponse update(long storeId, long callerId, StoreRequest req) {
+        assertOwnership(callerId, storeId);
+        stores.update(storeId, req);
+        return get(storeId);
+    }
+
+    /**
+     * Throws NotFoundException (404) if the store doesn't exist,
+     * ForbiddenException (403) if the caller isn't its owner.
+     */
+    public void assertOwnership(long callerId, long storeId) {
         StoreResponse existing = get(storeId);
         if (existing.ownerId() != callerId) {
             throw new ForbiddenException("You do not own this store");
         }
-        stores.update(storeId, req);
-        return get(storeId);
     }
 
     public StoreResponse get(long id) {
