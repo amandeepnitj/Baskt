@@ -11,6 +11,12 @@ C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\auth\Use
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\auth\UserRepository.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\BasktApplication.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\catalog\package-info.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\catalog\Product.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\catalog\ProductController.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\catalog\ProductRepository.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\catalog\ProductRequest.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\catalog\ProductResponse.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\catalog\ProductService.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\ApiExceptionHandler.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\ConflictException.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\ForbiddenException.java
@@ -18,6 +24,7 @@ C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\J
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\JsonAuthenticationEntryPoint.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\NotFoundException.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\package-info.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\PageResponse.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\SecurityConfig.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\UnauthorizedException.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\inventory\package-info.java
