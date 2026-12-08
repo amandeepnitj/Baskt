@@ -63,8 +63,34 @@ Spring Boot 4 requires the springdoc 3.x line; 2.x only targets Boot 3. 3.2.1 is
 ## Tests
 `ErrorHandlingIntegrationTest` asserts the `{error}` shape and status for 400, 401, 403, 404, 409, and that `/v3/api-docs` is publicly reachable (200, `paths` present).
 
-## Done when
-- [ ] CI green
-- [ ] `/swagger-ui.html` loads without a token
-- [ ] "Authorize" with a JWT lets you call a protected endpoint
-- [ ] Merged via PR into `main`
+## What
+Week 4, Session 1 — `GET /api/search`.
+
+One PostgreSQL query does three jobs:
+- `ST_DWithin(location, origin, radius_m)` — GiST-indexed radius filter
+- `p.name % :q` OR `ILIKE` — trigram fuzzy match (GIN-indexed) with a correctness fallback
+- `ORDER BY ST_Distance(...)` — nearest-first ordering
+
+Returns verified stores that stock a matching product, with price, stock,
+distance (km), and a stale flag (updated_at older than 7 days).
+
+## API
+`GET /api/search?q=&lat=&lng=&radiusKm=&page=&size=`
+- `q`, `lat`, `lng` required; `radiusKm` defaults 5, capped at 50; `size` capped 50
+- Logged-in users only (default per Phase 1 doc)
+- 400 on blank `q`, invalid lat/lng, or `radiusKm` out of range
+- 401 without a token
+
+## Tests
+- verified store within radius is returned with distance + not-stale
+- store outside radius is excluded
+- unverified store is excluded
+- missing `q` → 400 `{error}`
+- `radiusKm=999` → 400
+- anonymous → 401
+
+## Also fixed
+`MissingServletRequestParameterException` now maps to 400 `{error}` in
+`ApiExceptionHandler` — previously fell through to the catch-all and returned
+500 for any endpoint with a missing required `@RequestParam`.
+
