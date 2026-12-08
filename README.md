@@ -38,3 +38,33 @@ Java 21, Spring Boot, Spring Security (JWT), Spring Data JPA, PostgreSQL with Po
 
 ### Run everything with Docker
 docker compose up --build
+
+
+
+## What
+Week 3, Session 3 — API quality pass.
+
+- `ApiExceptionHandler` maps every domain exception to `{"error": "..."}`:
+  - 400 `BadRequestException`, `MethodArgumentNotValidException`, `MethodArgumentTypeMismatchException`
+  - 401 `UnauthorizedException`, `BadCredentialsException`
+  - 403 `ForbiddenException`, `AccessDeniedException`
+  - 404 `NotFoundException`
+  - 409 `ConflictException`
+  - 500 unexpected errors (specific handlers still win; `AccessDeniedException` is explicitly mapped so a 403 never becomes a 500)
+- Validation errors join field messages: `"name: must not be blank; price: must be greater than or equal to 0"`
+- `ErrorResponse` record — single stable `{error}` field
+- springdoc 3.2.0 (Boot 4 compatible), Swagger UI at `/swagger-ui.html`
+- Bearer auth scheme so the "Authorize" button works with a JWT
+- `SecurityConfig` permits `/swagger-ui.html`, `/swagger-ui/**`, `/v3/api-docs/**`
+
+## Why springdoc 3.2.0
+Spring Boot 4 requires the springdoc 3.x line; 2.x only targets Boot 3. 3.2.1 is documented but not yet published to Maven Central, so 3.2.0 is the latest resolvable release.
+
+## Tests
+`ErrorHandlingIntegrationTest` asserts the `{error}` shape and status for 400, 401, 403, 404, 409, and that `/v3/api-docs` is publicly reachable (200, `paths` present).
+
+## Done when
+- [ ] CI green
+- [ ] `/swagger-ui.html` loads without a token
+- [ ] "Authorize" with a JWT lets you call a protected endpoint
+- [ ] Merged via PR into `main`
