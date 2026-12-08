@@ -18,6 +18,7 @@ C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\catalog\
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\catalog\ProductResponse.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\catalog\ProductService.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\ApiExceptionHandler.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\BadRequestException.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\ConflictException.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\ForbiddenException.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\JsonAccessDeniedHandler.java
@@ -27,6 +28,11 @@ C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\p
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\PageResponse.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\SecurityConfig.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\UnauthorizedException.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\inventory\InventoryController.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\inventory\InventoryRepository.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\inventory\InventoryRequest.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\inventory\InventoryResponse.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\inventory\InventoryService.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\inventory\package-info.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\notification\package-info.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\search\package-info.java
