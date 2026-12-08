@@ -1,3 +1,6 @@
+com\avee\baskt\AbstractIntegrationTest.class
+com\avee\baskt\store\StoreIntegrationTest.class
+com\avee\baskt\auth\AuthIntegrationTest.class
 com\avee\baskt\SchemaMigrationTest.class
 com\avee\baskt\TestcontainersConfiguration.class
 com\avee\baskt\TestBasktApplication.class

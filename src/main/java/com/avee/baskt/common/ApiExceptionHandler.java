@@ -32,4 +32,13 @@ class ApiExceptionHandler {
                 .findFirst().orElse("Invalid request");
         return ResponseEntity.badRequest().body(Map.of("error", message));
     }
+    @ExceptionHandler(ForbiddenException.class)
+    ResponseEntity<Map<String, String>> forbidden(ForbiddenException e) {
+        return ResponseEntity.status(403).body(Map.of("error", e.getMessage()));
+    }
+
+    @ExceptionHandler(NotFoundException.class)
+    ResponseEntity<Map<String, String>> notFound(NotFoundException e) {
+        return ResponseEntity.status(404).body(Map.of("error", e.getMessage()));
+    }
 }
