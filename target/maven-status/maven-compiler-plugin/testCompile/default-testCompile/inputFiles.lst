@@ -4,7 +4,10 @@ C:\Users\User\Downloads\Firstproject\Baskt\src\test\java\com\avee\baskt\auth\Aut
 C:\Users\User\Downloads\Firstproject\Baskt\src\test\java\com\avee\baskt\catalog\ProductIntegrationTest.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\test\java\com\avee\baskt\common\ErrorHandlingIntegrationTest.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\test\java\com\avee\baskt\inventory\InventoryIntegrationTest.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\test\java\com\avee\baskt\inventory\upload\CsvParserTest.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\test\java\com\avee\baskt\inventory\upload\UploadIntegrationTest.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\test\java\com\avee\baskt\SchemaMigrationTest.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\test\java\com\avee\baskt\search\SearchIntegrationTest.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\test\java\com\avee\baskt\store\StoreIntegrationTest.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\test\java\com\avee\baskt\store\StoreServiceTest.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\test\java\com\avee\baskt\TestBasktApplication.java
