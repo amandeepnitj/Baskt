@@ -7,6 +7,7 @@ com\avee\baskt\store\StoreService.class
 com\avee\baskt\auth\package-info.class
 com\avee\baskt\catalog\ProductRequest.class
 com\avee\baskt\inventory\InventoryRepository.class
+com\avee\baskt\common\ErrorResponse.class
 com\avee\baskt\store\StoreRequest.class
 com\avee\baskt\auth\UserRepository.class
 com\avee\baskt\store\StoreRepository.class

@@ -4,6 +4,7 @@ com\avee\baskt\auth\AuthIntegrationTest.class
 com\avee\baskt\SchemaMigrationTest.class
 com\avee\baskt\inventory\InventoryIntegrationTest.class
 com\avee\baskt\TestcontainersConfiguration.class
+com\avee\baskt\common\ErrorHandlingIntegrationTest.class
 com\avee\baskt\store\StoreServiceTest.class
 com\avee\baskt\auth\AuthServiceTest.class
 com\avee\baskt\catalog\ProductIntegrationTest.class
