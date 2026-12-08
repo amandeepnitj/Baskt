@@ -2,8 +2,10 @@ com\avee\baskt\AbstractIntegrationTest.class
 com\avee\baskt\store\StoreIntegrationTest.class
 com\avee\baskt\auth\AuthIntegrationTest.class
 com\avee\baskt\SchemaMigrationTest.class
+com\avee\baskt\inventory\InventoryIntegrationTest.class
 com\avee\baskt\TestcontainersConfiguration.class
 com\avee\baskt\store\StoreServiceTest.class
 com\avee\baskt\auth\AuthServiceTest.class
 com\avee\baskt\catalog\ProductIntegrationTest.class
+com\avee\baskt\inventory\InventoryIntegrationTest$Fixture.class
 com\avee\baskt\TestBasktApplication.class
