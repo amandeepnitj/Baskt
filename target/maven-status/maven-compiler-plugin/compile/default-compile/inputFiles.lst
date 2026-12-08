@@ -20,6 +20,7 @@ C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\catalog\
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\ApiExceptionHandler.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\BadRequestException.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\ConflictException.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\ErrorResponse.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\ForbiddenException.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\JsonAccessDeniedHandler.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\common\JsonAuthenticationEntryPoint.java
