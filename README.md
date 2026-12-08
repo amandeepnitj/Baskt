@@ -94,3 +94,24 @@ distance (km), and a stale flag (updated_at older than 7 days).
 `ApiExceptionHandler` — previously fell through to the catch-all and returned
 500 for any endpoint with a missing required `@RequestParam`.
 
+
+## What
+Week 4, Session 2 — owners bulk-load inventory from a CSV.
+
+- `V2` migration: `upload_jobs` (store, uploader, status, row counts, error_report)
+- `CsvParser`: header `productId,price,inStock`; validates id, price (≥0, ≤2dp), inStock (true/false)
+- `POST /api/stores/{id}/inventory/upload` — owner only, multipart, max 5MB
+- All-or-nothing: unknown `productId`s reject the whole file and write nothing
+- Apply uses `INSERT ... ON CONFLICT DO UPDATE` in a `batchUpdate` (bulk wins; no 409 — the CSV is a full-state declaration, not a concurrent edit)
+- `GET /api/uploads/{id}` — uploader-only job status and error report
+
+## Decisions
+- **Synchronous** processing (RabbitMQ arrives Week 6). `status` column exists for the future async path; today PENDING → COMPLETED/FAILED within the request.
+- **Fail-fast** row parsing: the first bad row rejects the file with its line number. Accumulating all row errors is a noted Phase 2 improvement.
+- **`file_key` is null** for now — S3/MinIO is Session 3. Upload is not coupled to object storage yet.
+
+## Tests
+Parser units (valid, bad header, negative price, 3 decimals, bad inStock) + integration:
+201 with counts, unknown productId → 400 with zero writes, non-owner 403, customer 403, bad header 400.
+
+
