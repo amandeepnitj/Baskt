@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: com.avee.baskt.inventory.upload.UploadIntegrationTest
 -------------------------------------------------------------------------------
-Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.951 s -- in com.avee.baskt.inventory.upload.UploadIntegrationTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.159 s -- in com.avee.baskt.inventory.upload.UploadIntegrationTest

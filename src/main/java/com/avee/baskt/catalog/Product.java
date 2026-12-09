@@ -29,6 +29,11 @@ public class Product {
     @Column(length = 30)
     private String unit;
 
+    @Size(max = 500)
+    @Column(length = 500)
+    private String imageKey;
+
+
     protected Product() {} // JPA
 
     public Product(String name, String brand, String category, String unit) {
@@ -48,4 +53,6 @@ public class Product {
     public void setCategory(String category) { this.category = category; }
     public String getUnit() { return unit; }
     public void setUnit(String unit) { this.unit = unit; }
+    public String getImageKey() { return imageKey; }
+    public void setImageKey(String imageKey) { this.imageKey = imageKey; }
 }

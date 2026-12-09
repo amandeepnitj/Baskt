@@ -13,6 +13,8 @@ C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\BasktApp
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\catalog\package-info.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\catalog\Product.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\catalog\ProductController.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\catalog\ProductImageController.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\catalog\ProductImageService.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\catalog\ProductRepository.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\catalog\ProductRequest.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\catalog\ProductResponse.java
@@ -48,6 +50,9 @@ C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\search\S
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\search\SearchResponse.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\search\SearchResult.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\search\SearchService.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\storage\BucketInitializer.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\storage\StorageConfig.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\storage\StorageService.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\store\package-info.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\store\StoreController.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\store\StoreRepository.java
