@@ -60,8 +60,24 @@ services:
       interval: 5s
       timeout: 3s
       retries: 10
-
+#adding rabbitmq queue
+  rabbitmq:
+    image: rabbitmq:4-management
+    ports:
+      - "5672:5672"    # AMQP
+      - "15672:15672"  # management UI
+    environment:
+      RABBITMQ_DEFAULT_USER: guest
+      RABBITMQ_DEFAULT_PASS: guest
+    volumes:
+      - rabbitmqdata:/var/lib/rabbitmq
+    healthcheck:
+      test: [ "CMD", "rabbitmq-diagnostics", "-q", "ping" ]
+      interval: 10s
+      timeout: 5s
+      retries: 10
 volumes:
     pgdata:
     miniodata:
     redisdata:
+    rabbitmqdata:
