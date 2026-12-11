@@ -1,5 +1,8 @@
 package com.avee.baskt;
 
+
+import org.junit.jupiter.api.BeforeEach;
+import org.springframework.data.redis.core.StringRedisTemplate;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.webmvc.test.autoconfigure.AutoConfigureMockMvc;
@@ -12,6 +15,7 @@ import org.springframework.test.web.servlet.ResultActions;
 import org.testcontainers.containers.PostgreSQLContainer;
 import org.testcontainers.utility.DockerImageName;
 import org.testcontainers.containers.GenericContainer;
+import java.util.Set;
 import org.testcontainers.utility.DockerImageName;
 import org.springframework.test.context.DynamicPropertyRegistry;
 import org.springframework.test.context.DynamicPropertySource;
@@ -61,6 +65,8 @@ public abstract class AbstractIntegrationTest {
 
     @Autowired protected MockMvc mvc;
     @Autowired protected JdbcTemplate jdbc;
+    @Autowired private StringRedisTemplate redisTemplate;
+
 
     protected static String uniqueEmail() {
         return "user-" + UUID.randomUUID() + "@test.com";
@@ -98,5 +104,17 @@ public abstract class AbstractIntegrationTest {
 
     protected String adminToken() throws Exception {
         return loginToken(ADMIN_EMAIL, ADMIN_PASSWORD);
+    }
+    @BeforeEach
+    void clearRateLimitKeys() {
+        Set<String> keys = redisTemplate.keys("rl:*");
+        if (keys != null && !keys.isEmpty()) {
+            redisTemplate.delete(keys);
+        }
+    }
+    // In AbstractIntegrationTest
+    protected static String uniqueTestIp() {
+        long nano = System.nanoTime();
+        return "10." + ((nano >> 16) & 0xFF) + "." + ((nano >> 8) & 0xFF) + "." + (nano & 0xFF);
     }
 }

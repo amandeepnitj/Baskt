@@ -156,3 +156,6 @@ classpath:C:\Users\User\.m2\repository\org\springframework\spring-context-suppor
 classpath:C:\Users\User\.m2\repository\org\slf4j\slf4j-api\2.0.20\slf4j-api-2.0.20.jar	70255:1790088655000
 classpath:C:\Users\User\.m2\repository\org\apache\commons\commons-lang3\3.21.0\commons-lang3-3.21.0.jar	749083:1790366466000
 classpath:C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.21\jackson-annotations-2.21.jar	82104:1788391532192
+classpath:C:\Users\User\.m2\repository\com\bucket4j\bucket4j_jdk17-core\8.20.0\bucket4j_jdk17-core-8.20.0.jar	427433:1796970095097
+classpath:C:\Users\User\.m2\repository\com\bucket4j\bucket4j_jdk17-lettuce\8.20.0\bucket4j_jdk17-lettuce-8.20.0.jar	19162:1796970095191
+classpath:C:\Users\User\.m2\repository\com\bucket4j\bucket4j_jdk17-redis-common\8.20.0\bucket4j_jdk17-redis-common-8.20.0.jar	5078:1796970095291

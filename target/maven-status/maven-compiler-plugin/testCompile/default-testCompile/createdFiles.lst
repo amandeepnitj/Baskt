@@ -11,6 +11,7 @@ com\avee\baskt\AbstractIntegrationTest.class
 com\avee\baskt\catalog\ProductImageIntegrationTest.class
 com\avee\baskt\search\SearchIntegrationTest.class
 com\avee\baskt\auth\AuthIntegrationTest.class
+com\avee\baskt\common\RateLimitIntegrationTest.class
 com\avee\baskt\TestcontainersConfiguration.class
 com\avee\baskt\auth\AuthServiceTest.class
 com\avee\baskt\catalog\ProductIntegrationTest.class

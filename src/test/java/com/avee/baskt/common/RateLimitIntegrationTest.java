@@ -48,6 +48,7 @@ class RateLimitIntegrationTest extends AbstractIntegrationTest {
         for (int i = 0; i < 30; i++) {
             mockMvc.perform(get("/api/search")
                             .header("Authorization", "Bearer " + token)
+                            .header("X-Forwarded-For", uniqueTestIp())
                             .param("q", q).param("lat", "43.65").param("lng", "-79.38").param("radiusKm", "5"))
                     .andExpect(status().isOk());
         }
@@ -55,6 +56,7 @@ class RateLimitIntegrationTest extends AbstractIntegrationTest {
         // 31st → 429
         mockMvc.perform(get("/api/search")
                         .header("Authorization", "Bearer " + token)
+                        .header("X-Forwarded-For", uniqueTestIp())
                         .param("q", q).param("lat", "43.65").param("lng", "-79.38").param("radiusKm", "5"))
                 .andExpect(status().isTooManyRequests())
                 .andExpect(header().exists("Retry-After"));
