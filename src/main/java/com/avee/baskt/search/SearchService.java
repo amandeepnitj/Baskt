@@ -1,6 +1,7 @@
 package com.avee.baskt.search;
 
 import com.avee.baskt.common.BadRequestException;
+import org.springframework.cache.annotation.Cacheable;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -19,6 +20,11 @@ public class SearchService {
         this.searchRepository = searchRepository;
     }
 
+    @Cacheable(
+            cacheNames = "search",
+            key = "#q + ':' + T(java.lang.Math).round(#lat * 1000) + ':' " +
+                    "+ T(java.lang.Math).round(#lng * 1000) + ':' + #radiusKm + ':' + #page + ':' + #size"
+    )
     @Transactional(readOnly = true)
     public SearchResponse search(String q, Double lat, Double lng, Double radiusKm, int page, int size) {
         if (q == null || q.isBlank()) throw new BadRequestException("Query parameter 'q' is required");
