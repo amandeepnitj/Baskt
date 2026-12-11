@@ -85,13 +85,10 @@ classpath:C:\Users\User\.m2\repository\org\springframework\spring-webmvc\7.1.0\s
 classpath:C:\Users\User\.m2\repository\org\flywaydb\flyway-database-postgresql\12.11.0\flyway-database-postgresql-12.11.0.jar	50806:1783590706000
 classpath:C:\Users\User\.m2\repository\org\flywaydb\flyway-core\12.11.0\flyway-core-12.11.0.jar	809726:1783590707000
 classpath:C:\Users\User\.m2\repository\tools\jackson\core\jackson-databind\3.1.8\jackson-databind-3.1.8.jar	1958993:1792283187000
-classpath:C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.21\jackson-annotations-2.21.jar	82104:1788391532192
 classpath:C:\Users\User\.m2\repository\tools\jackson\core\jackson-core\3.1.8\jackson-core-3.1.8.jar	606159:1792282565000
 classpath:C:\Users\User\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.5\jakarta.xml.bind-api-4.0.5.jar	131219:1788391533324
 classpath:C:\Users\User\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.4\jakarta.activation-api-2.1.4.jar	67380:1788391534136
 classpath:C:\Users\User\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\4.2.0\spring-boot-autoconfigure-4.2.0.jar	374044:1795110944000
-classpath:C:\Users\User\.m2\repository\org\slf4j\slf4j-api\2.0.20\slf4j-api-2.0.20.jar	70255:1790088655000
-classpath:C:\Users\User\.m2\repository\org\apache\commons\commons-lang3\3.21.0\commons-lang3-3.21.0.jar	749083:1790366466000
 classpath:C:\Users\User\.m2\repository\org\springframework\boot\spring-boot-starter-security-oauth2-resource-server\4.2.0\spring-boot-starter-security-oauth2-resource-server-4.2.0.jar	4778:1795110959000
 classpath:C:\Users\User\.m2\repository\org\springframework\boot\spring-boot-security-oauth2-resource-server\4.2.0\spring-boot-security-oauth2-resource-server-4.2.0.jar	65131:1795110951000
 classpath:C:\Users\User\.m2\repository\org\springframework\security\spring-security-oauth2-jose\7.2.0\spring-security-oauth2-jose-7.2.0.jar	152485:1795101732000
@@ -156,3 +153,6 @@ classpath:C:\Users\User\.m2\repository\org\springframework\spring-messaging\7.1.
 classpath:C:\Users\User\.m2\repository\org\springframework\boot\spring-boot-starter-cache\4.2.0\spring-boot-starter-cache-4.2.0.jar	4746:1796966235923
 classpath:C:\Users\User\.m2\repository\org\springframework\boot\spring-boot-cache\4.2.0\spring-boot-cache-4.2.0.jar	83593:1796966236034
 classpath:C:\Users\User\.m2\repository\org\springframework\spring-context-support\7.1.0\spring-context-support-7.1.0.jar	177783:1796966235441
+classpath:C:\Users\User\.m2\repository\org\slf4j\slf4j-api\2.0.20\slf4j-api-2.0.20.jar	70255:1790088655000
+classpath:C:\Users\User\.m2\repository\org\apache\commons\commons-lang3\3.21.0\commons-lang3-3.21.0.jar	749083:1790366466000
+classpath:C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.21\jackson-annotations-2.21.jar	82104:1788391532192

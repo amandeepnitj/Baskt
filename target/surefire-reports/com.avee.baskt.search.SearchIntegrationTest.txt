@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: com.avee.baskt.search.SearchIntegrationTest
 -------------------------------------------------------------------------------
-Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.774 s -- in com.avee.baskt.search.SearchIntegrationTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.974 s -- in com.avee.baskt.search.SearchIntegrationTest
