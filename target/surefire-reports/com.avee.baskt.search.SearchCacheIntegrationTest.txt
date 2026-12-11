@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.avee.baskt.search.SearchCacheIntegrationTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.980 s -- in com.avee.baskt.search.SearchCacheIntegrationTest

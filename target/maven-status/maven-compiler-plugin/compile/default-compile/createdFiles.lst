@@ -41,6 +41,7 @@ com\avee\baskt\storage\StorageService$PresignedUpload.class
 com\avee\baskt\inventory\InventoryRepository.class
 com\avee\baskt\common\ErrorResponse.class
 com\avee\baskt\search\SearchService.class
+com\avee\baskt\common\RedisCacheConfig.class
 com\avee\baskt\store\StoreRepository.class
 com\avee\baskt\storage\StorageConfig.class
 com\avee\baskt\BasktApplication.class

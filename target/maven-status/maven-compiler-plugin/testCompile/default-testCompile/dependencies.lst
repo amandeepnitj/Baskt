@@ -1,4 +1,4 @@
-classpath:C:\Users\User\Downloads\Firstproject\Baskt\target\classes	64:283cd1cf9c15e47694f2ad787c3d959f8f6de6aca95b7beebb091ffdd262478d
+classpath:C:\Users\User\Downloads\Firstproject\Baskt\target\classes	65:4d62b2aa1bb864292c567a3a157c8b4b8f09b8a92a2ed18f3b762be394a083de
 classpath:C:\Users\User\.m2\repository\org\springdoc\springdoc-openapi-starter-webmvc-ui\3.2.0\springdoc-openapi-starter-webmvc-ui-3.2.0.jar	24727:1796725034028
 classpath:C:\Users\User\.m2\repository\org\springdoc\springdoc-openapi-starter-webmvc-api\3.2.0\springdoc-openapi-starter-webmvc-api-3.2.0.jar	47959:1796725034236
 classpath:C:\Users\User\.m2\repository\org\springdoc\springdoc-openapi-starter-common\3.2.0\springdoc-openapi-starter-common-3.2.0.jar	612783:1796725034291
@@ -225,3 +225,18 @@ classpath:C:\Users\User\.m2\repository\io\netty\netty-handler\4.2.20.Final\netty
 classpath:C:\Users\User\.m2\repository\io\netty\netty-transport-native-unix-common\4.2.20.Final\netty-transport-native-unix-common-4.2.20.Final.jar	47411:1796792919154
 classpath:C:\Users\User\.m2\repository\io\netty\netty-transport-classes-epoll\4.2.20.Final\netty-transport-classes-epoll-4.2.20.Final.jar	159713:1796792919417
 classpath:C:\Users\User\.m2\repository\io\netty\netty-resolver\4.2.20.Final\netty-resolver-4.2.20.Final.jar	32974:1796792919357
+classpath:C:\Users\User\.m2\repository\org\springframework\boot\spring-boot-starter-data-redis\4.2.0\spring-boot-starter-data-redis-4.2.0.jar	4783:1796966231536
+classpath:C:\Users\User\.m2\repository\org\springframework\boot\spring-boot-data-redis\4.2.0\spring-boot-data-redis-4.2.0.jar	90667:1796966231696
+classpath:C:\Users\User\.m2\repository\io\lettuce\lettuce-core\7.8.0.RELEASE\lettuce-core-7.8.0.RELEASE.jar	2852516:1796966233738
+classpath:C:\Users\User\.m2\repository\redis\clients\authentication\redis-authx-core\0.1.1-beta2\redis-authx-core-0.1.1-beta2.jar	18264:1796966233833
+classpath:C:\Users\User\.m2\repository\io\projectreactor\reactor-core\3.9.0\reactor-core-3.9.0.jar	1938897:1796966233645
+classpath:C:\Users\User\.m2\repository\io\netty\netty-resolver-dns\4.2.20.Final\netty-resolver-dns-4.2.20.Final.jar	180558:1796966233832
+classpath:C:\Users\User\.m2\repository\io\netty\netty-codec-dns\4.2.20.Final\netty-codec-dns-4.2.20.Final.jar	74045:1796966233967
+classpath:C:\Users\User\.m2\repository\org\springframework\data\spring-data-redis\4.2.0\spring-data-redis-4.2.0.jar	2554206:1796966234998
+classpath:C:\Users\User\.m2\repository\org\springframework\data\spring-data-keyvalue\4.2.0\spring-data-keyvalue-4.2.0.jar	141217:1796966235130
+classpath:C:\Users\User\.m2\repository\org\springframework\spring-oxm\7.1.0\spring-oxm-7.1.0.jar	60086:1796966235276
+classpath:C:\Users\User\.m2\repository\org\springframework\boot\spring-boot-netty\4.2.0\spring-boot-netty-4.2.0.jar	9808:1796966235551
+classpath:C:\Users\User\.m2\repository\org\springframework\spring-messaging\7.1.0\spring-messaging-7.1.0.jar	615374:1796966235834
+classpath:C:\Users\User\.m2\repository\org\springframework\boot\spring-boot-starter-cache\4.2.0\spring-boot-starter-cache-4.2.0.jar	4746:1796966235923
+classpath:C:\Users\User\.m2\repository\org\springframework\boot\spring-boot-cache\4.2.0\spring-boot-cache-4.2.0.jar	83593:1796966236034
+classpath:C:\Users\User\.m2\repository\org\springframework\spring-context-support\7.1.0\spring-context-support-7.1.0.jar	177783:1796966235441

@@ -1,6 +1,7 @@
 com\avee\baskt\store\StoreIntegrationTest.class
 com\avee\baskt\SchemaMigrationTest.class
 com\avee\baskt\inventory\InventoryIntegrationTest.class
+com\avee\baskt\search\SearchCacheIntegrationTest.class
 com\avee\baskt\common\ErrorHandlingIntegrationTest.class
 com\avee\baskt\store\StoreServiceTest.class
 com\avee\baskt\inventory\InventoryIntegrationTest$Fixture.class
