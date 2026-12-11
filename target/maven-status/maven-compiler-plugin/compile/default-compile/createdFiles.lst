@@ -38,6 +38,7 @@ com\avee\baskt\catalog\ProductImageController.class
 com\avee\baskt\inventory\InventoryService.class
 com\avee\baskt\common\package-info.class
 com\avee\baskt\storage\StorageService$PresignedUpload.class
+com\avee\baskt\common\RateLimitFilter.class
 com\avee\baskt\inventory\InventoryRepository.class
 com\avee\baskt\common\ErrorResponse.class
 com\avee\baskt\search\SearchService.class
@@ -50,6 +51,7 @@ com\avee\baskt\auth\RegisterRequest.class
 com\avee\baskt\common\PageResponse.class
 com\avee\baskt\common\JsonAuthenticationEntryPoint.class
 com\avee\baskt\auth\AuthService.class
+com\avee\baskt\common\RateLimitConfig.class
 com\avee\baskt\common\SecurityConfig.class
 com\avee\baskt\storage\StorageService.class
 com\avee\baskt\auth\JwtService.class
