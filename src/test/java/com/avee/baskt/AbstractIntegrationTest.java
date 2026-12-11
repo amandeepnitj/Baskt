@@ -117,4 +117,16 @@ public abstract class AbstractIntegrationTest {
         long nano = System.nanoTime();
         return "10." + ((nano >> 16) & 0xFF) + "." + ((nano >> 8) & 0xFF) + "." + (nano & 0xFF);
     }
+    //from reddismq
+    private static final GenericContainer<?> RABBIT =
+            new GenericContainer<>(DockerImageName.parse("rabbitmq:4-management"))
+                    .withExposedPorts(5672);
+
+    static { RABBIT.start(); }
+
+    @DynamicPropertySource
+    static void rabbitProps(DynamicPropertyRegistry r) {
+        r.add("spring.rabbitmq.host", RABBIT::getHost);
+        r.add("spring.rabbitmq.port", RABBIT::getFirstMappedPort);
+    }
 }

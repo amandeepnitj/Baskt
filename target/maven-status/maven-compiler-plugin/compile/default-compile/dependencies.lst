@@ -132,7 +132,9 @@ classpath:C:\Users\User\.m2\repository\software\amazon\awssdk\metrics-spi\2.59.1
 classpath:C:\Users\User\.m2\repository\software\amazon\awssdk\json-utils\2.59.11\json-utils-2.59.11.jar	34007:1796792917743
 classpath:C:\Users\User\.m2\repository\software\amazon\awssdk\third-party-jackson-core\2.59.11\third-party-jackson-core-2.59.11.jar	587819:1796792918103
 classpath:C:\Users\User\.m2\repository\software\amazon\awssdk\endpoints-spi\2.59.11\endpoints-spi-2.59.11.jar	18606:1796792917733
+classpath:C:\Users\User\.m2\repository\io\netty\netty-codec-http\4.2.20.Final\netty-codec-http-4.2.20.Final.jar	686567:1796792918613
 classpath:C:\Users\User\.m2\repository\io\netty\netty-codec-base\4.2.20.Final\netty-codec-base-4.2.20.Final.jar	156501:1796792918289
+classpath:C:\Users\User\.m2\repository\io\netty\netty-codec-compression\4.2.20.Final\netty-codec-compression-4.2.20.Final.jar	238243:1796792918324
 classpath:C:\Users\User\.m2\repository\io\netty\netty-transport\4.2.20.Final\netty-transport-4.2.20.Final.jar	553002:1796792919255
 classpath:C:\Users\User\.m2\repository\io\netty\netty-common\4.2.20.Final\netty-common-4.2.20.Final.jar	906489:1796792919222
 classpath:C:\Users\User\.m2\repository\io\netty\netty-buffer\4.2.20.Final\netty-buffer-4.2.20.Final.jar	380463:1796792919178
@@ -159,3 +161,9 @@ classpath:C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-annota
 classpath:C:\Users\User\.m2\repository\com\bucket4j\bucket4j_jdk17-core\8.20.0\bucket4j_jdk17-core-8.20.0.jar	427433:1796970095097
 classpath:C:\Users\User\.m2\repository\com\bucket4j\bucket4j_jdk17-lettuce\8.20.0\bucket4j_jdk17-lettuce-8.20.0.jar	19162:1796970095191
 classpath:C:\Users\User\.m2\repository\com\bucket4j\bucket4j_jdk17-redis-common\8.20.0\bucket4j_jdk17-redis-common-8.20.0.jar	5078:1796970095291
+classpath:C:\Users\User\.m2\repository\org\springframework\boot\spring-boot-starter-amqp\4.2.0\spring-boot-starter-amqp-4.2.0.jar	4747:1796982080771
+classpath:C:\Users\User\.m2\repository\org\springframework\boot\spring-boot-amqp\4.2.0\spring-boot-amqp-4.2.0.jar	40058:1796982080958
+classpath:C:\Users\User\.m2\repository\org\apache\qpid\protonj2-client\1.4.0\protonj2-client-1.4.0.jar	353940:1796982081202
+classpath:C:\Users\User\.m2\repository\org\apache\qpid\protonj2\1.4.0\protonj2-1.4.0.jar	930870:1796982081491
+classpath:C:\Users\User\.m2\repository\org\springframework\amqp\spring-amqp-client\4.2.0\spring-amqp-client-4.2.0.jar	93891:1796982081209
+classpath:C:\Users\User\.m2\repository\org\springframework\amqp\spring-amqp\4.2.0\spring-amqp-4.2.0.jar	240520:1796982081288
