@@ -49,9 +49,12 @@ C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\inventor
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\inventory\upload\UploadJobRepository.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\inventory\upload\UploadService.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\notification\Inquiry.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\notification\InquiryConsumer.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\notification\InquiryController.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\notification\InquiryCreatedEvent.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\notification\InquiryProducer.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\notification\InquiryRepository.java
+C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\notification\InquiryService.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\notification\package-info.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\notification\RabbitConfig.java
 C:\Users\User\Downloads\Firstproject\Baskt\src\main\java\com\avee\baskt\search\package-info.java
