@@ -39,10 +39,9 @@ spring:
           multiplier: 2.0
           max-interval: 10s
 management:
-  endpoints:
-    web:
-      exposure:
-        include: health,info
+  health:
+    redis:
+      enabled: false
   #added for rabbitmq
 
 
