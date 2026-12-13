@@ -68,3 +68,6 @@ springdoc:
     tags-sorter: alpha
   api-docs:
     path: /v3/api-docs
+
+server:
+  port: ${PORT:8080}
