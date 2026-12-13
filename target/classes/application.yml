@@ -23,27 +23,28 @@ spring:
       redis:
         time-to-live: 60000   # 60 seconds default
         cache-null-values: false
+
+  rabbitmq:
+    host: ${RABBITMQ_HOST:localhost}
+    port: ${RABBITMQ_PORT:5672}
+    username: ${RABBITMQ_USER:guest}
+    password: ${RABBITMQ_PASS:guest}
+    listener:
+      simple:
+        default-requeue-rejected: false   # rejected messages go to DLX, not requeued
+        retry:
+          enabled: true
+          max-attempts: 3
+          initial-interval: 2s
+          multiplier: 2.0
+          max-interval: 10s
 management:
   endpoints:
     web:
       exposure:
         include: health,info
   #added for rabbitmq
-  spring:
-    rabbitmq:
-      host: ${RABBITMQ_HOST:localhost}
-      port: ${RABBITMQ_PORT:5672}
-      username: ${RABBITMQ_USER:guest}
-      password: ${RABBITMQ_PASS:guest}
-      listener:
-        simple:
-          default-requeue-rejected: false   # rejected messages go to DLX, not requeued
-          retry:
-            enabled: true
-            max-attempts: 3
-            initial-interval: 2s
-            multiplier: 2.0
-            max-interval: 10s
+
 
 app:
   jwt:
@@ -68,3 +69,6 @@ springdoc:
     tags-sorter: alpha
   api-docs:
     path: /v3/api-docs
+
+server:
+  port: ${PORT:8080}
