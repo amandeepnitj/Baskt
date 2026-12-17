@@ -51,8 +51,8 @@ app:
     secret: ${JWT_SECRET:dev-only-secret-change-me-at-least-32-chars}
     expiry-minutes: 60
   admin:
-    email: ${ADMIN_EMAIL:}
-    password: ${ADMIN_PASSWORD:}
+    email: ${ADMIN_EMAIL:admin@baskt.local}
+    password: ${ADMIN_PASSWORD:choose-a-strong-password}
 
   storage:
     endpoint: ${MINIO_ENDPOINT:http://localhost:9000}

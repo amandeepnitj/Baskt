@@ -34,6 +34,7 @@ class AdminSeeder implements ApplicationRunner {
             return;
         }
         if (users.existsByEmail(email)) {
+            log.info("Admin seeding skipped: admin already exists ({})", email);
             return;
         }
         users.save(new User(email, encoder.encode(password), Role.ADMIN));

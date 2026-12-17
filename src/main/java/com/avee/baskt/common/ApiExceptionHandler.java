@@ -1,5 +1,6 @@
 package com.avee.baskt.common;
 
+import org.slf4j.LoggerFactory;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.AccessDeniedException;
@@ -11,9 +12,12 @@ import org.springframework.web.method.annotation.MethodArgumentTypeMismatchExcep
 import org.springframework.web.bind.MissingServletRequestParameterException;
 
 import java.util.Map;
+import org.slf4j.Logger;
 
 @RestControllerAdvice
 class ApiExceptionHandler {
+    private static final Logger log = LoggerFactory.getLogger(ApiExceptionHandler.class);
+
 
     @ExceptionHandler(ConflictException.class)
     ResponseEntity<Map<String, String>> conflict(ConflictException e) {
@@ -71,19 +75,19 @@ class ApiExceptionHandler {
         return ResponseEntity.status(HttpStatus.UNAUTHORIZED)
                 .body(new ErrorResponse("Invalid email or password"));
     }
-
-    // ---- fallback for anything unexpected ----
-
-    @ExceptionHandler(Exception.class)
-    public ResponseEntity<ErrorResponse> unexpected(Exception e) {
-        // Log the real cause, return a safe message
-        // (add a Logger field if you don't have one)
-        return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR)
-                .body(new ErrorResponse("Something went wrong"));
-    }
     @ExceptionHandler(MissingServletRequestParameterException.class)
     public ResponseEntity<ErrorResponse> missingParam(MissingServletRequestParameterException e) {
         return ResponseEntity.badRequest()
                 .body(new ErrorResponse("Missing required parameter '" + e.getParameterName() + "'"));
     }
+
+    // ---- fallback for anything unexpected ----
+
+    @ExceptionHandler(Exception.class)
+    public ResponseEntity<ErrorResponse> unexpected(Exception e) {
+        log.error("Unhandled Exception",e);
+        return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR)
+                .body(new ErrorResponse("Something went wrong"));
+    }
+
 }

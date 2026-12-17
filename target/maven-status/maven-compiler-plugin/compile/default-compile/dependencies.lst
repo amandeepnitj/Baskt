@@ -168,3 +168,4 @@ classpath:C:\Users\User\.m2\repository\org\springframework\boot\spring-boot-rabb
 classpath:C:\Users\User\.m2\repository\org\springframework\amqp\spring-rabbit\4.2.0\spring-rabbit-4.2.0.jar	645080:1796983089814
 classpath:C:\Users\User\.m2\repository\org\springframework\amqp\spring-amqp\4.2.0\spring-amqp-4.2.0.jar	240520:1796982081288
 classpath:C:\Users\User\.m2\repository\com\rabbitmq\amqp-client\5.37.1\amqp-client-5.37.1.jar	741139:1796983090214
+classpath:C:\Users\User\.m2\repository\me\paulschwarz\spring-dotenv\4.0.0\spring-dotenv-4.0.0.jar	10323:1797426540890
