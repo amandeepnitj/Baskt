@@ -1,4 +1,4 @@
-classpath:C:\Users\User\Downloads\Firstproject\Baskt\target\classes	81:8377cdfd798c93e29f1747cc8222d74e7f2bbccda59a504b95fc803e8f98de42
+classpath:C:\Users\User\Downloads\Firstproject\Baskt\target\classes	81:6ed98de1501d1ce34521e6e0e332b4ef93598d5fe680c79c1c7c033a5f318111
 classpath:C:\Users\User\.m2\repository\org\springdoc\springdoc-openapi-starter-webmvc-ui\3.2.0\springdoc-openapi-starter-webmvc-ui-3.2.0.jar	24727:1796725034028
 classpath:C:\Users\User\.m2\repository\org\springdoc\springdoc-openapi-starter-webmvc-api\3.2.0\springdoc-openapi-starter-webmvc-api-3.2.0.jar	47959:1796725034236
 classpath:C:\Users\User\.m2\repository\org\springdoc\springdoc-openapi-starter-common\3.2.0\springdoc-openapi-starter-common-3.2.0.jar	612783:1796725034291
@@ -248,3 +248,5 @@ classpath:C:\Users\User\.m2\repository\org\springframework\boot\spring-boot-rabb
 classpath:C:\Users\User\.m2\repository\org\springframework\amqp\spring-rabbit\4.2.0\spring-rabbit-4.2.0.jar	645080:1796983089814
 classpath:C:\Users\User\.m2\repository\org\springframework\amqp\spring-amqp\4.2.0\spring-amqp-4.2.0.jar	240520:1796982081288
 classpath:C:\Users\User\.m2\repository\com\rabbitmq\amqp-client\5.37.1\amqp-client-5.37.1.jar	741139:1796983090214
+classpath:C:\Users\User\.m2\repository\me\paulschwarz\spring-dotenv\4.0.0\spring-dotenv-4.0.0.jar	10323:1797426540890
+classpath:C:\Users\User\.m2\repository\io\github\cdimascio\dotenv-java\3.0.0\dotenv-java-3.0.0.jar	17102:1797426540966
