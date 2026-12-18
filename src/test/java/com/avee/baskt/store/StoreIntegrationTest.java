@@ -9,8 +9,7 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.patch;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.put;
-import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.header;
-import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
 
 class StoreIntegrationTest extends AbstractIntegrationTest {
 
@@ -182,5 +181,28 @@ class StoreIntegrationTest extends AbstractIntegrationTest {
                 "SELECT ST_AsText(location::geometry) FROM stores WHERE id = ?", String.class, id);
 
         assertThat(wkt).isEqualTo("POINT(77.209 28.6139)");
+    }
+    @Test
+    void adminListsUnverifiedStores() throws Exception {
+        // owner creates a store (unverified)
+        String owner = tokenFor("STORE_OWNER");
+        mvc.perform(post("/api/stores")
+                        .header("Authorization", "Bearer " + owner)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("{\"name\":\"Pending Store\",\"phone\":\"1234567890\"," +
+                                "\"address\":\"1 Test St\",\"latitude\":43.65,\"longitude\":-79.38}"))
+                .andExpect(status().isCreated());
+
+        mvc.perform(get("/api/admin/stores")
+                        .header("Authorization", "Bearer " + adminToken()))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.content").isArray());
+    }
+
+    @Test
+    void nonAdminCannotListUnverified() throws Exception {
+        mvc.perform(get("/api/admin/stores")
+                        .header("Authorization", "Bearer " + tokenFor("CUSTOMER")))
+                .andExpect(status().isForbidden());
     }
 }
