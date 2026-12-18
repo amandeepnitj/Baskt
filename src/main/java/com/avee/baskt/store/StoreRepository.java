@@ -14,7 +14,7 @@ public class StoreRepository {
             SELECT id, owner_id, name, phone, address, verified,
                    ST_Y(location::geometry) AS latitude,
                    ST_X(location::geometry) AS longitude
-            FROM stores
+            FROM stores s
             """;
 
     private static final RowMapper<StoreResponse> MAPPER = (rs, i) -> new StoreResponse(
@@ -61,6 +61,17 @@ public class StoreRepository {
                 """,
                 r.name(), r.phone(), r.address(),
                 r.longitude().doubleValue(), r.latitude().doubleValue(), id);
+    }
+
+    public List<StoreResponse> findUnverified(int limit, int offset) {
+        return jdbc.query(SELECT + " WHERE s.verified = false ORDER BY s.id LIMIT ? OFFSET ?",
+                MAPPER, limit, offset);
+    }
+
+    public long countUnverified() {
+        Long n = jdbc.queryForObject(
+                "SELECT COUNT(*) FROM stores WHERE verified = false", Long.class);
+        return n == null ? 0 : n;
     }
 
     public int markVerified(long id) {

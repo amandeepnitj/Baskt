@@ -2,6 +2,7 @@ package com.avee.baskt.store;
 
 import com.avee.baskt.common.ForbiddenException;
 import com.avee.baskt.common.NotFoundException;
+import com.avee.baskt.common.PageResponse;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -49,5 +50,14 @@ public class StoreService {
         if (stores.markVerified(id) == 0) {
             throw new NotFoundException("Store not found");
         }
+    }
+
+    public PageResponse<StoreResponse> unverified(int page, int size) {
+        int safeSize = Math.min(Math.max(size, 1), 50);
+        int safePage = Math.max(page, 0);
+        List<StoreResponse> content = stores.findUnverified(safeSize, safePage * safeSize);
+        long total = stores.countUnverified();
+        int totalPages = (int) Math.ceil((double) total / safeSize);
+        return new PageResponse<>(content, safePage, safeSize, total, totalPages);
     }
 }
